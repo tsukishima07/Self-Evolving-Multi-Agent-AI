@@ -1,0 +1,6 @@
+.env
+__pycache__/
+cache/
+evo.db
+*.gz
+node_modules/
